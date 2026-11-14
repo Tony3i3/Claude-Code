@@ -1,0 +1,5 @@
+{
+  "name": "tony3i3-mods",
+  "owner": { "name": "Tony3i3" },
+  "plugins": [{ "name": "forest-moss", "source": "./forest-moss" }]
+}
